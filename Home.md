@@ -1,16 +1,6 @@
 # ◈ SOUNDCHAIN ◈
 
-```
-╔═══════════════════════════════════════════════════════════════════════╗
-║                                                                       ║
-║   ┏━┓┏━┓╻ ╻┏┓╻╺┳┓┏━╸╻ ╻┏━┓╻┏┓╻                                       ║
-║   ┗━┓┃ ┃┃ ┃┃┗┫ ┃┃┃  ┣━┫┣━┫┃┃┗┫                                       ║
-║   ┗━┛┗━┛┗━┛╹ ╹╺┻┛┗━╸╹ ╹╹ ╹╹╹ ╹                                       ║
-║                                                                       ║
-║                  ◈ THE SOURCE CODE OF MUSIC ◈                         ║
-║                                                                       ║
-╚═══════════════════════════════════════════════════════════════════════╝
-```
+### The Source Code of Music
 
 > _"To understand the nature of our reality, we must look past the 'pixels' of matter and see the source code beneath."_
 
